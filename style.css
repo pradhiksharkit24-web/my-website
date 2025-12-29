@@ -1,0 +1,112 @@
+/* ===== GENERAL ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  color: #333;
+}
+
+/* ===== HEADER ===== */
+.header {
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+}
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 5px solid white;
+  object-fit: cover;
+  margin-bottom: 15px;
+  box-shadow: 0 0 25px rgba(255,255,255,0.9);
+}
+
+/* ===== CARD (USED FOR ALL SECTIONS) ===== */
+.card {
+  background: white;
+  margin: 20px auto;
+  padding: 25px;
+  width: 80%;
+  max-width: 650px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+.card h2 {
+  color: #764ba2;
+  margin-bottom: 10px;
+}
+
+/* ===== SKILLS ===== */
+.skills span {
+  display: inline-block;
+  background: #667eea;
+  color: white;
+  padding: 8px 15px;
+  margin: 6px;
+  border-radius: 20px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.skills span:hover {
+  background: #764ba2;
+}
+
+/* ===== LIST STYLES (Projects & Certifications) ===== */
+.card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.card ul li {
+  padding: 8px 0;
+  font-size: 15px;
+}
+
+/* ===== CONTACT SECTION ===== */
+.card p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* ===== SOCIAL LINKS ===== */
+.card a {
+  text-decoration: none;
+  color: #667eea;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.card a:hover {
+  color: #764ba2;
+  text-decoration: underline;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  color: white;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  .card {
+    width: 90%;
+  }
+
+  .profile-pic {
+    width: 120px;
+    height: 120px;
+  }
+}
